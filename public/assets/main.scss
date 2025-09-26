@@ -1,0 +1,32 @@
+@import "scss/scss_folders/Libs/bootstrap";
+@import "scss/scss_folders/Libs/font-awsowm";
+@import "scss/scss_folders/Libs/normalize";
+@import "scss/scss_folders/pages/home";
+@import "scss/scss_folders/pages/loader";
+@import "scss/scss_folders/pages/serveses";
+@import "scss/scss_folders/pages/contact";
+@import "scss/scss_folders/pages/about";
+@import "scss/scss_folders/pages/blog";
+@import "scss/scss_folders/pages/single-blog";
+
+/* width */
+body::-webkit-scrollbar {
+    width: 10px;
+    }
+    
+    /* Track */
+    body::-webkit-scrollbar-track {
+    background: $white-color;
+    }
+    
+    /* Handle */
+    body::-webkit-scrollbar-thumb {
+    background: $navbar-bg;
+    border-radius: 8px;
+    border: 1px solid #fff;
+    }
+    
+    /* Handle on hover */
+    body::-webkit-scrollbar-thumb:hover {
+    background: $navbar-bg;
+}

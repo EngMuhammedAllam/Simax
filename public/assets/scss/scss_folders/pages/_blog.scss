@@ -1,0 +1,12 @@
+@import "../mixin/home-mxin";
+@import "../variables/home-var";
+
+.pagination {
+    margin-top: 3rem;
+    a {
+        color: $navbar-bg;
+        &:hover {
+            color: $navbar-bg;
+        } 
+    }
+}

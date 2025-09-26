@@ -1,0 +1,57 @@
+@import "../mixin/home-mxin";
+@import "../variables/home-var";
+
+.photo {
+    background-image: url(./../../assets/images/blog-3.jpg);
+    background-size: cover; 
+    height: 50vh; 
+    background-attachment: fixed;
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-color: $restumping-page-bfeore;
+    }
+    h1 {
+        color: $navbar-bg;
+        font-size: 3rem;
+        font-weight: bold;
+        margin-top: 5rem;
+    }
+    p {
+        svg {
+            color: $white-color;
+        }
+        a {
+            font-size: 20px;
+            color: $white-color;
+        }
+        .two {
+            color: $navbar-bg;
+        }
+    }
+    .text {
+        animation-duration: 2s;
+    }
+}
+
+.main {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: $about-color;
+    @media(max-width: 992px) {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+    .card {
+        border: 0;
+        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+        .message {
+            padding-bottom: 2.5rem;
+        }
+    }
+}
+
+

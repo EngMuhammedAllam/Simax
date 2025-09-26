@@ -1,0 +1,117 @@
+@import "../mixin/home-mxin";
+@import "../variables/home-var";
+
+.photo {
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-color: $restumping-page-bfeore;
+    }
+    h1 {
+        color: $navbar-bg;
+        font-size: 3rem;
+        font-weight: bold;
+    }
+    p {
+        svg {
+            color: $white-color;
+        }
+        a {
+            font-size: 20px;
+            color: $white-color;
+        }
+        .two {
+            color: $navbar-bg;
+        }
+    }
+    .text {
+        animation-duration: 2s;
+    }
+}
+
+.main-section {
+    .side-bar {
+        background-color: #ddd;
+        padding: 30px;
+        margin-bottom: 2rem;
+        border-radius: 8px;
+        .name {
+            padding-bottom: 14px;
+            h4 {
+                font-weight: bold;
+                color: $navbar-bg;
+            }
+        }
+        .servese{
+            background-color: #fff;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            a {
+                color: $black-color;
+                transition: all 0.1s ease;
+                &:hover {
+                    color: $navbar-bg
+                }
+            }
+        }
+    }
+    .image {
+        img {
+            border-radius: 8px;
+        }
+    }
+    .download {
+        padding: 25px;
+        background-color: $black-color;
+        color: $white-color;
+        border-radius: 8px;
+        h4 {
+            margin-bottom: 15px;
+        }
+        .pdf {
+            padding-left: 15px;
+        }
+        .file {
+            padding-left: 15px;
+        }
+        .file , .pdf {
+            .btn {
+                color: $white-color;
+                background-color: $navbar-bg;
+            }
+        }
+    }
+
+
+    .other-side {
+        h2 {
+            font-weight: bold;
+            padding-top: 1rem;
+            margin-bottom: 0;
+        }
+        .one {
+            padding: 1rem 0 1rem 0;
+            margin-bottom: 0;
+        }
+        .designs {
+            padding-top: 1rem;
+            .design {
+                padding: 25px;
+                box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+                border-radius: 8px;
+                border-left: 5px solid $navbar-bg;
+                svg {
+                    color: $navbar-bg;
+                }
+            }
+        }
+        .last {
+            margin-bottom: 0;
+            padding-top: 2rem;
+        }
+    }
+}
